@@ -6,7 +6,6 @@ class Solution {
             int min = Math.abs(array[i] - n);
             if(num > min) {
                 num = min;
-                System.out.println("a " + array[i] + " " + answer);
                 answer = array[i];
             } else if(num == min) {
                 answer = array[i] < answer ? array[i] : answer;
